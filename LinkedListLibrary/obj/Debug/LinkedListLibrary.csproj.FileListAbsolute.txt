@@ -1,0 +1,6 @@
+C:\Users\tkbkr\source\repos\LinkedListLibrary\LinkedListLibrary\bin\Debug\LinkedListLibrary.dll
+C:\Users\tkbkr\source\repos\LinkedListLibrary\LinkedListLibrary\bin\Debug\LinkedListLibrary.pdb
+C:\Users\tkbkr\source\repos\LinkedListLibrary\LinkedListLibrary\obj\Debug\LinkedListLibrary.csproj.AssemblyReference.cache
+C:\Users\tkbkr\source\repos\LinkedListLibrary\LinkedListLibrary\obj\Debug\LinkedListLibrary.csproj.CoreCompileInputs.cache
+C:\Users\tkbkr\source\repos\LinkedListLibrary\LinkedListLibrary\obj\Debug\LinkedListLibrary.dll
+C:\Users\tkbkr\source\repos\LinkedListLibrary\LinkedListLibrary\obj\Debug\LinkedListLibrary.pdb
